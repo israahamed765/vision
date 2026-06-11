@@ -160,7 +160,7 @@ export default function App() {
               <h1 id="app-title" className="text-xl sm:text-2xl font-black tracking-tight flex items-center gap-2">
                 بصيرة <span className="text-xs font-semibold px-2 py-0.5 rounded-md bg-zinc-800 text-zinc-400 border border-zinc-700">العين الرقمية</span>
               </h1>
-              <p className="text-xs text-zinc-400 mt-1">الموجه الفوري الذكي للمكفوفين وضعاف البصر بـ AI</p>
+              <p className="text-xs text-zinc-400 mt-1">الموجه الفوري الذكي للمكفوفين وضعاف البصر</p>
             </div>
           </div>
 
